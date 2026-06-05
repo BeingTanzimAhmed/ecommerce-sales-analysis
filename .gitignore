@@ -1,0 +1,33 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+ds_env/
+
+# Power BI temp/cache
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Large raw datasets (optional)
+*.csv
+
+# Excel temporary files
+~$*.xlsx
+
+# Notebook autosaves
+*.ipynb_checkpoints
+
+# Python environment configs
+.python-version
